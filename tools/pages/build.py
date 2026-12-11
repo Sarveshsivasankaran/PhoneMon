@@ -69,6 +69,7 @@ def build(out):
     # the target of the pairing QR code (Settings › Wi-Fi › Pair a phone over Wi-Fi): hands the link to the app
     (out / 'pair').mkdir()
     shutil.copy(PAGES / 'pair.html', out / 'pair' / 'index.html')
+    shutil.copy(PAGES / 'sponsor.html', out / 'sponsor.html')
     print(f'web demo written to {out}')
 
 
