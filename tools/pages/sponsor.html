@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Support PhoneMon with UPI</title>
+<link rel="icon" href="./favicon.ico">
+<style>
+:root { color-scheme: dark; --bg:#07090d; --panel:#10141b; --line:#333b47; --text:#eef2f6; --muted:#a9b4c4; --accent:#2dd4bf; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,sans-serif; }
+main { width:min(100% - 2rem, 31rem); margin:clamp(1rem, 8vw, 4rem) auto; }
+h1 { margin:.45rem 0; line-height:1.15; font-size:clamp(1.75rem,6vw,2.35rem); }
+p { margin:.7rem 0; }
+.meta { color:var(--muted); }
+.card { border:1px solid var(--line); border-radius:1rem; padding:clamp(1rem,4vw,1.5rem); margin:1rem 0; background:var(--panel); }
+.qr { display:block; width:min(100%,13.5rem); height:auto; margin:0 auto 1rem; border-radius:.6rem; image-rendering:pixelated; }
+.btn { display:block; border-radius:.65rem; background:var(--accent); color:#062b26; text-align:center; padding:.7rem 1rem; font-weight:700; text-decoration:none; }
+code { overflow-wrap:anywhere; user-select:all; }
+a { color:var(--accent); }
+a:focus-visible { outline:3px solid var(--text); outline-offset:4px; }
+</style>
+</head>
+<body>
+<main>
+  <a href="./">PhoneMon</a>
+  <h1>Support PhoneMon with UPI</h1>
+  <p class="meta">If PhoneMon is useful to you, you can send a one-time contribution. You choose the amount.</p>
+  <div class="card">
+    <img class="qr" id="pay-qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQ4AAAEOAQAAAABQysQIAAACP0lEQVR4nO2aQW4iUQxEX4+RsjQ3mKN8bjBnmpt9DhTJLCMZ1Sz8O0SzSSRGSayhxQKaWrj02+Uqwybeua4/3kPAA/KA/N8QpOqkoQCfFgOfimEBYFJ+p3I/yMgkxUiGSaYpqajVV90Y/QC4bAd4ijOXLS+nbdsUJGzb6fNruRtyePvh5cAG9vzresCeP72Wfw25HgcMab78/G0xvrSWeyC3PsJlmhbDpGzcRzets/jrBW21ri58pk9JMCxu9zsysqDmUTIUo5pIdbMnI2mmTwWmaVKCSTVn+zJSIM30JRGANLNtHyVDEq5kWIzc5SK9q9Ylw6qJpHQpABQsJf9O5X6YEa9eDliK5zPbKkM9b+nTgvXsaVqgEorvVO5Hz8iVPncHDqAY6erbR/hk2aG50gQsF9GTUbrwiSt95m4YbEl6S0bclG2uwRos49qTUbpsjVekicuiFK8ro/J1FqiIxEgGpXg9GeGziq8QYZrJwGfNqZaMAAaMBIv9zW5ZOzIqxV57Lb1O2JHeNh9JgMWofJSw1neNz0gVXUu0VUemFWlbMtoTRPprspi7SjRlBLttsAp6MRSj8TwquYZyp7ot67qmibULAhhA+YcaT00ZAXUcpvKrStfa2vVkVMlozSBIKE3A2/ZRLKtQXqg8A9C3j2yPEgnL0bmSChTtGL2BXE4Hn09BMizOpqk4f1Utd0De/MbnqkwEw6QaRk3P6Lpt25GnOB8up+sRC1620/UIl+3Ta7kfsj3+ofGAPCB3Q/4AloSaPX0j7GsAAAAASUVORK5CYII=" width="294" height="294" alt="Scan to support PhoneMon using a UPI app">
+    <a class="btn" href="upi://pay?pa=sarveshsivasankaran%40okicici&amp;pn=Sarvesh+Sivasankaran&amp;cu=INR">Open a UPI app</a>
+    <p class="meta">On a computer, scan the QR with Google Pay or another UPI app. If the app doesn’t open, copy this ID into your UPI app:</p>
+    <p><code>sarveshsivasankaran@okicici</code></p>
+    <p class="meta">Check that your app shows <strong>Sarvesh Sivasankaran</strong> before confirming. This page does not process payments.</p>
+  </div>
+  <a href="https://github.com/Sarveshsivasankaran/PhoneMon">Back to the GitHub repository</a>
+</main>
+</body>
+</html>
